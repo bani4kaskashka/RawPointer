@@ -1,0 +1,7 @@
+# Changes
+
+- 0.1.0 (2026-12-19): first build. Windows arrow and hand in menus, game cursor steered onto it, any-patch RED4ext plugin. Boots on 2.51 (hidden test); the cursor itself is not tested in game yet.
+- 0.2.0 (2026-12-20): reworked cursor steering and kept the Windows cursor inside the game window. The steering turned out to be useless (see 0.3.0).
+- 0.3.0 (2026-12-20): steering removed. The 0.2 log showed the game's cursor already follows the Windows cursor in menus (every raw mouse event carries the Windows position), so 0.1 and 0.2 steering did nothing useful. Fixes from the 0.2 test: arrow jumping when a menu reopened (0.2's warp, gone), hand stuck after the cursor left an inventory button (now also needs something clickable under the cursor), shape taken from whichever cursor spoke last when two are up. Computers and other in-world screens go back to the game's own cursor (0.2 showed a misaligned Windows cursor there). After turning V in the inventory the Windows cursor returns to where it was.
+- 0.3.1 (2026-12-20): the drag-to-turn box around V in the inventory shows the arrow, not the hand. After turning V the Windows cursor really goes back where you grabbed (0.3.0 tried while the game still held it at the screen centre).
+- 1.0.0 (2026-12-20): first release. Cleaned down to what works: no more cursor put-back after turning V (the game places the cursor itself), no diagnostics or per-second log lines.
